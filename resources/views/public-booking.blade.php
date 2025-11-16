@@ -47,7 +47,7 @@
             </div>
 
             <button type="submit"
-                    class="w-full inline-flex justify-center rounded-md border border-transparent bg-amber-500 px-4 py-2 text-base font-medium text-white shadow-sm hover:bg-amber-600 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:ring-offset-2 disabled:opacity-50">
+                    class="w-full inline-flex justify-center rounded-md border border-transparent bg-amber-500 px-4 py-2 text-base font-medium shadow-sm hover:bg-amber-600 btn-outline-light focus:outline-none focus:ring-2 focus:ring-amber-500 focus:ring-offset-2 disabled:opacity-50">
                 Submit booking
             </button>
         </form>
