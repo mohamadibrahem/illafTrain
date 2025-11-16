@@ -6,8 +6,6 @@
             <code class="font-mono text-xs bg-gray-100 px-1 py-0.5 rounded">POST /api/bookings</code> endpoint.
         </p>
 
-        <div id="alert" class="hidden mb-6 rounded border px-4 py-3 text-sm"></div>
-
         <form id="booking-form" class="space-y-6">
             <div>
                 <label for="customer_name" class="block text-sm font-medium text-gray-700">Full name</label>
@@ -51,6 +49,8 @@
                 Submit booking
             </button>
         </form>
+        <div id="alert" class="hidden mb-6 rounded border px-4 py-3 text-sm"></div>
+
     </div>
 
     <script>
